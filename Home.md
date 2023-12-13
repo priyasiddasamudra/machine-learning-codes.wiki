@@ -12,10 +12,10 @@ x_actual = tf.constant(0, dtype=tf.float32)
 l1_loss = tf.abs(x_pre - x_actual)
 l2_loss = tf.square(x_pre - x_actual)
 
-# Convert to NumPy arrays for plotting
+%Convert to NumPy arrays for plotting
 x_, l1_, l2_ = x_pre.numpy(), l1_loss.numpy(), l2_loss.numpy()
 
-# Plot the L1 and L2 loss values
+Plot the L1 and L2 loss values
 plt.plot(x_, l1_, label='L1 Loss')
 plt.plot(x_, l2_, label='L2 Loss')
 plt.legend()
@@ -28,30 +28,30 @@ plt.show()
 ## LINEAR REGRESSION
 import numpy as np
 import matplotlib.pyplot as plt
-# Generate synthetic data
+%Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
-# Plot the data
+% Plot the data
 plt.scatter(X, y, label='Data')
 plt.xlabel('X')
 plt.ylabel('y')
 plt.title('Linear Regression Example')
 plt.show()
-# Split the data into training and testing sets (if needed)
-# from sklearn.model_selection import train_test_split
-# X_train, X_test, y_train, y_test = train_test_split(X, y,
-#test_size=0.2, random_state=42)
-# Perform linear regression
+% Split the data into training and testing sets (if needed)
+% from sklearn.model_selection import train_test_split
+% X_train, X_test, y_train, y_test = train_test_split(X, y,
+% test_size=0.2, random_state=42)
+% Perform linear regression
 from sklearn.linear_model import LinearRegression
-# Create a Linear Regression model
+% Create a Linear Regression model
 model = LinearRegression()
-# Fit the model to the data
+% Fit the model to the data
 model.fit(X, y)
-# Print the coefficients (slope and intercept)
+% Print the coefficients (slope and intercept)
 print("Slope (Coefficient):", model.coef_)
 print("Intercept:", model.intercept_)
-# Plot the regression line
+% Plot the regression line
 plt.scatter(X, y, label='Data')
 plt.plot(X, model.predict(X), color='red', label='Regression Line')
 plt.xlabel('X')
@@ -64,40 +64,40 @@ plt.show()
 import numpy as np
 import matplotlib.pyplot as plt
 
-# Generate synthetic data
+% Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
 
-# Define the learning rate and number of iterations
+%Define the learning rate and number of iterations
 learning_rate = 0.01
 num_iterations = 1000
 
-# Initialize the slope (theta1) and intercept (theta0) with random values
+%Initialize the slope (theta1) and intercept (theta0) with random values
 theta0 = np.random.randn()
 theta1 = np.random.randn()
 
-# Perform gradient descent
+% Perform gradient descent
 for i in range(num_iterations):
     # Calculate the predictions
     y_pred = theta0 + theta1 * X
 
-    # Calculate the error
+  % Calculate the error
     error = y_pred - y
 
-    # Calculate the gradient with respect to theta0 and theta1
+    % Calculate the gradient with respect to theta0 and theta1
     gradient_theta0 = (1/len(X)) * np.sum(error)
     gradient_theta1 = (1/len(X)) * np.sum(error * X, axis=0)
 
-    # Update the parameters using the gradient and learning rate
+   % Update the parameters using the gradient and learning rate
     theta0 = theta0 - learning_rate * gradient_theta0
     theta1 = theta1 - learning_rate * gradient_theta1
 
-# Print the final parameters
+% Print the final parameters
 print("Intercept (theta0):", theta0)
 print("Slope (theta1):", theta1)
 
-# Plot the data and the regression line
+% Plot the data and the regression line
 plt.scatter(X, y, label='Data')
 plt.plot(X, theta0 + theta1 * X, color='red', label='Regression Line')
 plt.xlabel('X')
@@ -106,30 +106,30 @@ plt.title('Linear Regression with Gradient Descent')Welcome to the machine-learn
 ## LINEAR REGRESSION
 import numpy as np
 import matplotlib.pyplot as plt
-# Generate synthetic data
+% Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
-# Plot the data
+% Plot the data
 plt.scatter(X, y, label='Data')
 plt.xlabel('X')
 plt.ylabel('y')
 plt.title('Linear Regression Example')
 plt.show()
-# Split the data into training and testing sets (if needed)
-# from sklearn.model_selection import train_test_split
-# X_train, X_test, y_train, y_test = train_test_split(X, y,
-#test_size=0.2, random_state=42)
-# Perform linear regression
+%Split the data into training and testing sets (if needed)
+% from sklearn.model_selection import train_test_split
+% X_train, X_test, y_train, y_test = train_test_split(X, y,
+%test_size=0.2, random_state=42)
+% Perform linear regression
 from sklearn.linear_model import LinearRegression
-# Create a Linear Regression model
+% Create a Linear Regression model
 model = LinearRegression()
-# Fit the model to the data
+% Fit the model to the data
 model.fit(X, y)
-# Print the coefficients (slope and intercept)
+%Print the coefficients (slope and intercept)
 print("Slope (Coefficient):", model.coef_)
 print("Intercept:", model.intercept_)
-# Plot the regression line
+% Plot the regression line
 plt.scatter(X, y, label='Data')
 plt.plot(X, model.predict(X), color='red', label='Regression Line')
 plt.xlabel('X')
@@ -142,40 +142,40 @@ plt.show()
 import numpy as np
 import matplotlib.pyplot as plt
 
-# Generate synthetic data
+%Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
 
-# Define the learning rate and number of iterations
+%Define the learning rate and number of iterations
 learning_rate = 0.01
 num_iterations = 1000
 
-# Initialize the slope (theta1) and intercept (theta0) with random values
+% Initialize the slope (theta1) and intercept (theta0) with random values
 theta0 = np.random.randn()
 theta1 = np.random.randn()
 
-# Perform gradient descent
+%Perform gradient descent
 for i in range(num_iterations):
     # Calculate the predictions
     y_pred = theta0 + theta1 * X
 
-    # Calculate the error
+ % Calculate the error
     error = y_pred - y
 
-    # Calculate the gradient with respect to theta0 and theta1
+  %Calculate the gradient with respect to theta0 and theta1
     gradient_theta0 = (1/len(X)) * np.sum(error)
     gradient_theta1 = (1/len(X)) * np.sum(error * X, axis=0)
 
-    # Update the parameters using the gradient and learning rate
+   % Update the parameters using the gradient and learning rate
     theta0 = theta0 - learning_rate * gradient_theta0
     theta1 = theta1 - learning_rate * gradient_theta1
 
-# Print the final parameters
+%Print the final parameters
 print("Intercept (theta0):", theta0)
 print("Slope (theta1):", theta1)
 
-# Plot the data and the regression line
+%Plot the data and the regression line
 plt.scatter(X, y, label='Data')
 plt.plot(X, theta0 + theta1 * X, color='red', label='Regression Line')
 plt.xlabel('X')
@@ -190,26 +190,26 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import Lasso, Ridge
 from sklearn.metrics import mean_squared_error
 
-# Generate synthetic data
+% Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
 
-# Create models for L1 and L2 regularization
+%Create models for L1 and L2 regularization
 lasso_model = Lasso(alpha=1.0) # L1 regularization (alpha parameter controls the strength)
 ridge_model = Ridge(alpha=1.0) # L2 regularization (alpha parameter controls the strength)
 
-# Fit the models to the data
+%Fit the models to the data
 lasso_model.fit(X, y)
 ridge_model.fit(X, y)
 
-# Print the coefficients and intercepts
+% Print the coefficients and intercepts
 print("Lasso Model Coefficients:", lasso_model.coef_)
 print("Lasso Model Intercept:", lasso_model.intercept_)
 print("Ridge Model Coefficients:", ridge_model.coef_)
 print("Ridge Model Intercept:", ridge_model.intercept_)
 
-# Plot the data and regression lines for Lasso and Ridge
+% Plot the data and regression lines for Lasso and Ridge
 plt.scatter(X, y, label='Data')
 plt.plot(X, lasso_model.predict(X), color='red', label='Lasso Regression Line')
 plt.plot(X, ridge_model.predict(X), color='green', label='Ridge Regression Line')
@@ -219,7 +219,7 @@ plt.title('L1 and L2 Regularization for Linear Regression')
 plt.legend()
 plt.show()
 
-# Calculate mean squared error for both models
+% Calculate mean squared error for both models
 lasso_mse = mean_squared_error(y, lasso_model.predict(X))
 ridge_mse = mean_squared_error(y, ridge_model.predict(X))
 print("Lasso Mean Squared Error:", lasso_mse)
@@ -268,26 +268,26 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import Lasso, Ridge
 from sklearn.metrics import mean_squared_error
 
-# Generate synthetic data
+% Generate synthetic data
 np.random.seed(0)
 X = 2 * np.random.rand(100, 1)
 y = 4 + 3 * X + np.random.randn(100, 1)
 
-# Create models for L1 and L2 regularization
+% Create models for L1 and L2 regularization
 lasso_model = Lasso(alpha=1.0) # L1 regularization (alpha parameter controls the strength)
 ridge_model = Ridge(alpha=1.0) # L2 regularization (alpha parameter controls the strength)
 
-# Fit the models to the data
+% Fit the models to the data
 lasso_model.fit(X, y)
 ridge_model.fit(X, y)
 
-# Print the coefficients and intercepts
+% Print the coefficients and intercepts
 print("Lasso Model Coefficients:", lasso_model.coef_)
 print("Lasso Model Intercept:", lasso_model.intercept_)
 print("Ridge Model Coefficients:", ridge_model.coef_)
 print("Ridge Model Intercept:", ridge_model.intercept_)
 
-# Plot the data and regression lines for Lasso and Ridge
+% Plot the data and regression lines for Lasso and Ridge
 plt.scatter(X, y, label='Data')
 plt.plot(X, lasso_model.predict(X), color='red', label='Lasso Regression Line')
 plt.plot(X, ridge_model.predict(X), color='green', label='Ridge Regression Line')
@@ -297,7 +297,7 @@ plt.title('L1 and L2 Regularization for Linear Regression')
 plt.legend()
 plt.show()
 
-# Calculate mean squared error for both models
+% Calculate mean squared error for both models
 lasso_mse = mean_squared_error(y, lasso_model.predict(X))
 ridge_mse = mean_squared_error(y, ridge_model.predict(X))
 print("Lasso Mean Squared Error:", lasso_mse)
@@ -344,7 +344,7 @@ x = np.linspace(-5.0, 5.0, 100)
 y = np.sqrt(10*2 - x*2)
 y=np.hstack([y,-y])
 x=np.hstack([x,-x])
-#plt.plot(y)
+%plt.plot(y)
 x1 = np.linspace(-5.0, 5.0, 100)
 y1 = np.sqrt(5*2 - x1*2)
 y1=np.hstack([y1,-y1])
@@ -359,12 +359,12 @@ df2 =pd.DataFrame(np.vstack([y1,x1]).T,columns=['X1','X2'])
 df2['Y']=1
 df = df1._append(df2)
 df.head(5)
-#plt.plot(df2)
-### Independent and Dependent features
+%plt.plot(df2)
+%Independent and Dependent features
 X = df.iloc[:, :2]  
 y = df.Y
-#plt.plot(y)
-## Split the dataset into train and test
+%plt.plot(y)
+% Split the dataset into train and test
 from sklearn.model_selection import train_test_split
 X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=0)
 y_train
@@ -375,13 +375,13 @@ from sklearn.metrics import accuracy_score
 y_pred = classifier.predict(X_test)
 accuracy_score(y_test, y_pred)
 df.head()
-# We need to find components for the Polynomical Kernel
-#X1,X2,X1_square,X2_square,X1*X2
+% We need to find components for the Polynomical Kernel
+%X1,X2,X1_square,X2_square,X1*X2
 df['X1_Square']= df['X1']**2
 df['X2_Square']= df['X2']**2
 df['X1*X2'] = (df['X1'] *df['X2'])
 df.head()
-### Independent and Dependent features
+% Independent and Dependent features
 X = df[['X1','X2','X1_Square','X2_Square','X1*X2']]
 y = df['Y']
 y
@@ -406,7 +406,7 @@ x = np.linspace(-5.0, 5.0, 100)
 y = np.sqrt(10*2 - x)
 y=np.hstack([y,-y])
 x=np.hstack([x,-x])
-#plt.plot(y)
+%plt.plot(y)
 x1 = np.linspace(-5.0, 5.0, 100)
 y1 = np.sqrt(5*2 - x1)
 y1=np.hstack([y1,-y1])
@@ -421,12 +421,12 @@ df2 =pd.DataFrame(np.vstack([y1,x1]).T,columns=['X1','X2'])
 df2['Y']=1
 df = df1._append(df2)
 df.head(5)
-#plt.plot(df2)
+%plt.plot(df2)
 ### Independent and Dependent features
 X = df.iloc[:, :2]  
 y = df.Y
-#plt.plot(y)
-## Split the dataset into train and test
+%plt.plot(y)
+% Split the dataset into train and test
 from sklearn.model_selection import train_test_split
 X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=0)
 y_train
@@ -437,13 +437,13 @@ from sklearn.metrics import accuracy_score
 y_pred = classifier.predict(X_test)
 accuracy_score(y_test, y_pred)
 df.head()
-# We need to find components for the Polynomical Kernel
-#X1,X2,X1_square,X2_square,X1*X2
+% We need to find components for the Polynomical Kernel
+%X1,X2,X1_square,X2_square,X1*X2
 df['X1_Square']= df['X1']
 df['X2_Square']= df['X2']
 df['X1*X2'] = (df['X1'] *df['X2'])
 df.head()
-### Independent and Dependent features
+% Independent and Dependent features
 X = df[['X1','X2','X1_Square','X2_Square','X1*X2']]
 y = df['Y']
 y
@@ -468,12 +468,12 @@ x = np.linspace(-5.0, 5.0, 100)
 y = 1 / (1 + np.exp(-x))
 y=np.hstack([y,-y])
 x=np.hstack([x,-x])
-#plt.plot(y)
+%plt.plot(y)
 x1 = np.linspace(-5.0, 5.0, 100)
 y1 = 1 / (1 + np.exp(-x))
 y1=np.hstack([y1,-y1])
 x1=np.hstack([x1,-x1])
-#plt.plot(y1)
+%plt.plot(y1)
 plt.scatter(y,x)
 plt.scatter(y1,x1)
 import pandas as pd
@@ -483,12 +483,12 @@ df2 =pd.DataFrame(np.vstack([y1,x1]).T,columns=['X1','X2'])
 df2['Y']=1
 df = df1._append(df2)
 df.head(5)
-#plt.plot(df2)
-### Independent and Dependent features
+%plt.plot(df2)
+% Independent and Dependent features
 X = df.iloc[:, :2]  
 y = df.Y
-#plt.plot(y)
-## Split the dataset into train and test
+%plt.plot(y)
+% Split the dataset into train and test
 from sklearn.model_selection import train_test_split
 X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.25,random_state=0)
 y_train
@@ -499,13 +499,13 @@ from sklearn.metrics import accuracy_score
 y_pred = classifier.predict(X_test)
 accuracy_score(y_test, y_pred)
 df.head()
-# We need to find components for the Polynomical Kernel
-#X1,X2,X1_square,X2_square,X1*X2
+% We need to find components for the Polynomical Kernel
+%X1,X2,X1_square,X2_square,X1*X2
 df['X1_Square']= df['X1']
 df['X2_Square']= df['X2']
 df['X1*X2'] = (df['X1'] *df['X2'])
 df.head()
-### Independent and Dependent features
+% Independent and Dependent features
 X = df[['X1','X2','X1_Square','X2_Square','X1*X2']]
 y = df['Y']
 y
@@ -530,16 +530,16 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 sns.set(context="notebook", palette="Spectral", style = 'darkgrid' ,font_scale = 1.5, color_codes=True)
 
-# Importing the dataset
+% Importing the dataset
 dataset = pd.read_csv('D:\ML\Mall_Customers.csv')
 dataset.head()
 dataset.info()
 dataset.describe()
 dataset.isnull().sum()
 dataset.drop_duplicates(inplace=True)
-# using only Spending_Score and income variable for easy visualisation
+% using only Spending_Score and income variable for easy visualisation
 X = dataset.iloc[:, [2, 3]].values
-# Using the elbow method to find the optimal number of clusters
+% Using the elbow method to find the optimal number of clusters
 from sklearn.cluster import KMeans
 wcss = []
 for i in range(1, 11):
@@ -553,10 +553,10 @@ plt.title('The Elbow Method')
 plt.xlabel('Number of clusters')
 plt.ylabel('WCSS')
 plt.show()
-# Fitting K-Means to the dataset
+% Fitting K-Means to the dataset
 kmeans = KMeans(n_clusters = 5, init = 'k-means++', random_state = 42)
 y_kmeans = kmeans.fit_predict(X)
-# Visualising the clusters
+% Visualising the clusters
 plt.figure(figsize=(15,7))
 sns.scatterplot(X[y_kmeans == 0, 0], X[y_kmeans == 0, 1], color = 'yellow', label = 'Cluster 1',s=50)
 sns.scatterplot(X[y_kmeans == 1, 0], X[y_kmeans == 1, 1], color = 'blue', label = 'Cluster 2',s=50)
@@ -576,20 +576,20 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
 
-# Load the dataset
+% Load the dataset
 data = pd.read_csv('D:\ML\Mall_Customers.csv')
 
-# Selecting 'Annual Income' and 'Spending Score' columns for clustering
+% Selecting 'Annual Income' and 'Spending Score' columns for clustering
 X = data.iloc[:, [3, 4]].values  # Adjust the column indices as needed
 
-# Choosing the number of clusters (let's say 5 in this case)
+% Choosing the number of clusters (let's say 5 in this case)
 num_clusters = 5
 
-# Applying KMeans
+% Applying KMeans
 kmeans = KMeans(n_clusters=num_clusters, init='k-means++', random_state=42)
 y_kmeans = kmeans.fit_predict(X)
 
-# Visualizing the clusters
+% Visualizing the clusters
 plt.figure(figsize=(8, 6))
 for i in range(num_clusters):
     plt.scatter(X[y_kmeans == i, 0], X[y_kmeans == i, 1], label=f'Cluster {i + 1}')

@@ -4,11 +4,11 @@ import numpy as np
 import tensorflow as tf
 import matplotlib.pyplot as plt
 
-# Define a range of input values
+%Define a range of input values
 x_pre = tf.linspace(-1., 1., 100)
 x_actual = tf.constant(0, dtype=tf.float32)
 
-# Calculate L1 and L2 losses for the range of input values
+%Calculate L1 and L2 losses for the range of input values
 l1_loss = tf.abs(x_pre - x_actual)
 l2_loss = tf.square(x_pre - x_actual)
 
